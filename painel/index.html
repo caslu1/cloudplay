@@ -2093,14 +2093,16 @@
 
   // The message sent to the customer with the code (copied to WhatsApp, etc.).
   // Where customers get the app (the message after a code is made).
-  const APP_LINK = "https://dl.ntdev.in/14922";
-  const APP_DOWNLOADER = "5259665";
+  const APP_LINK = "http://aftv.news/7127310";
+  const APP_DOWNLOADER = "7127310";
   // What the copy buttons put on the clipboard: the code ready to paste in WhatsApp (bold).
   const codeLine = (c) => "🔑 Código de acesso: *" + c.code + "*";
   function messageFor(c) {
     if (isTrial(c)) {
       return "🚀 CLOUDPLAY – TESTE GRÁTIS\n\n" +
         "🎬 Experimente o CloudPlay e descubra uma nova forma de aproveitar seu entretenimento favorito!\n\n" +
+        "Link para baixar o app:\n" + APP_LINK + "\n" +
+        "Downloader: " + APP_DOWNLOADER + "\n\n" +
         "🔑 Código de teste: " + c.code + "\n\n" +
         "📲 Acesse o aplicativo e aproveite a experiência!";
     }
